@@ -1,0 +1,5 @@
+{
+  "name": "FinVue - Personal Finance Dashboard",
+  "description": "A clean, interactive personal finance dashboard with real-time insights, transaction management, and role-based access control.",
+  "requestFramePermissions": []
+}
